@@ -2,6 +2,13 @@
 
 //Bruteforce
 
+'''bruteforce approach is xor approach where we can xor all the elements and 
+the result will be the single element as all other elements are present twice
+ and will cancel each other out. This approach has a time complexity of O(n) 
+ and space complexity of O(1).'''
+
+ //optimal
+ 
 class Solution {
 public:
     int singleNonDuplicate(vector<int>& arr) {
